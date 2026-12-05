@@ -1,0 +1,9 @@
+# Never commit project datasets, audio, labels, or local venv
+*.csv
+*.parquet
+*.mp3
+*.wav
+.venv/
+first/
+__pycache__/
+.DS_Store
