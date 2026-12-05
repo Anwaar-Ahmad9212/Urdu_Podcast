@@ -1,4 +1,4 @@
-# Urdu Podcast Emotion & Trend Analyzer (Task 5)
+# Urdu Podcast Emotion & Trend Analyzer 
 
 ## Setup
 1. Run Cells 5–16 of `phase2_pipeline.ipynb` on Colab GPU.
@@ -7,6 +7,9 @@
    - `model_config.json`
 3. Place them in `streamlit_app/weights/`.
 4. **Do NOT upload any dataset CSVs, audio files, or labels** to your Streamlit repository.
+
+https://urdupodcast.streamlit.app/
+
 
 ## Run Locally / Deploy
 ```bash
